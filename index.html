@@ -18,11 +18,14 @@
     </header>
 
     <div class="w3-container">
-        <button class="w3-button w3-lightgray">Lichte modus</button>
+        <button class="w3-button w3-lightgray"  onclick="lightMode()">Lichte modus</button>
         <button class="w3-button w3-black" onclick="darkMode()">Donkere modus</button>
     <script>
         function darkMode() {
             document.body.classList.toggle("w3-dark-mode");
+        }
+        function lightMode() {
+            document.body.classList.toggle("w3-light-mode");
         }
     </script>
     </div>
