@@ -12,3 +12,8 @@ $("#film1").hover(
             $(this).removeClass("w3-pale-yellow").addClass("w3-amber");
         }
     );
+
+$("#reserveer").dblclick(function() {
+        $(this).removeClass("w3-indigo").addClass("w3-green");
+        $(this).text("ticket gereserveerd!");
+});
