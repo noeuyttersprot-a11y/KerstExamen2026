@@ -8,3 +8,7 @@ $("#reserveer").dblclick(function() {
         $(this).removeClass("w3-indigo").addClass("w3-green");
         $(this).text("ticket gereserveerd!");
 });
+
+$("#donkere modus").click(function() {
+        $(this).addClass(w3-background-black);
+});
